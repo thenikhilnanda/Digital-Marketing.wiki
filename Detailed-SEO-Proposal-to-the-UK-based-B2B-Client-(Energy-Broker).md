@@ -15,7 +15,7 @@
 
 We are excited to offer our SEO services to your UK-based B2B energy brokerage. Our team of experienced SEO professionals understands the challenges and opportunities in the energy brokerage industry, and we are committed to helping you increase your online presence, attract more customers, and grow your business. Our proposal outlines a comprehensive approach to SEO, including keyword research, on-page optimization, link building, and reporting, all designed to deliver measurable results for your business.
 
-Take A Peek At Some Of Our Top Offerings As One Of The Top SEO Experts In The Industry Today
+### Take A Peek At Some Of Our Top Offerings As One Of The Top SEO Experts In The Industry Today
 
 **1. The Client's Current Keyword Rankings:**
 We will conduct comprehensive keyword research to identify the client's existing keywords and their ranking positions on search engines like Google, Bing, and Yahoo.
