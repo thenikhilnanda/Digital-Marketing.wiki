@@ -15,7 +15,7 @@
 
 We are excited to offer our SEO services to your UK-based B2B energy brokerage & We understand that your company is one of the leading business utility brokers in the UK, helping business owners to find better deals on their business electricity and gas prices. Our SEO proposal is designed to help your company improve its online visibility, increase organic traffic, and attract more potential customers. 
 
-Our team of experienced SEO professionals understands the challenges and opportunities in the energy brokerage industry. We are committed to helping you increase your online presence, attract more customers, and grow your business. Our proposal outlines a comprehensive approach to SEO, including keyword research, on-page optimization, link building, and reporting, all designed to deliver measurable results for your business.
+Our team of experienced SEO professionals understands the challenges and opportunities in the energy brokerage industry. We are committed to helping you increase your online presence, attract more customers, and grow your business. This proposal outlines a comprehensive approach to SEO, including keyword research, on-page optimization, link building, and reporting, all designed to deliver measurable results for your business.
 
 
 ### Objective of Our SEO Campaign:
