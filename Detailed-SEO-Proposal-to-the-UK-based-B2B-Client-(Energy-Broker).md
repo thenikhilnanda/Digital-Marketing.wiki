@@ -61,10 +61,9 @@ Basically,
 Our SEO proposal is a long-term strategy, and we recommend a minimum engagement of six months to see significant results. 
 
 **Here is an overview of our proposed timeline:**
-
-**Month 1-2:** Keyword research and on-page optimization
-**Month 3-4:** Content creation and link building
-**Month 5-6:** Technical SEO and ongoing optimization and maintenance
+* **Month 1-2:** Keyword research and on-page optimization
+* **Month 3-4:** Content creation and link building
+* **Month 5-6:** Technical SEO and ongoing optimization and maintenance
 
 **7. Planning, Reporting, and Forecasting:**
 Our team will develop a detailed SEO plan with a clear timeline, milestones, and deliverables. We will provide you with regular reports and updates on your website's performance and track the progress of our SEO efforts. Our aim is to provide you with a transparent and measurable SEO strategy that delivers results.
