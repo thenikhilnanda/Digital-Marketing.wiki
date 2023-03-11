@@ -28,8 +28,10 @@ Our objective is to increase your website's visibility on search engines, such a
 **1. The Client's Current Keyword Rankings:**
 We will conduct extensive keyword research to identify the most relevant and valuable keywords that your target audience is using to search for energy brokers and business utility prices in the UK. We will analyze the search volume, competition, and relevance of each keyword to ensure we target the most profitable keywords for your business.
 
+
 **2. Site Audit and Review:**
 We will conduct a comprehensive site audit and review of your website, including technical SEO and backlinks. Our team will analyze your website's structure, content, mobile-friendliness, loading speed, meta tags, sitemap, and other critical aspects. Additionally, We will also conduct a thorough backlink analysis to identify any toxic or low-quality links that may be impacting your website's ranking.
+
 
 **3. Keyword Identification and Prioritization:**
 Our team will conduct extensive keyword research to identify the most relevant and high-traffic keywords for your business. We will prioritize these keywords based on their relevance, search volume, competition, and user intent. Our aim is to identify the keywords that will drive quality traffic to your website and generate leads for your business.
