@@ -61,6 +61,7 @@ Basically,
 Our SEO proposal is a long-term strategy, and we recommend a minimum engagement of six months to see significant results. 
 
 **Here is an overview of our proposed timeline:**
+
 **Month 1-2:** Keyword research and on-page optimization
 **Month 3-4:** Content creation and link building
 **Month 5-6:** Technical SEO and ongoing optimization and maintenance
@@ -80,7 +81,7 @@ Our monthly deliverables will include:
 In addition to the above perks, we will also provide ongoing support and consultation to ensure that the client's SEO strategy continues to align with their business goals and evolves with changes in the search engine landscape.
 
 
-### End Words: SEO Proposal:
+### End Words: SEO Proposal
 Our SEO proposal is designed to help your company improve its online visibility, increase organic traffic, and attract more potential customers. We believe that by implementing our SEO strategy, we can help your business become one of the top B2B energy brokers in the UK. We believe that our proposed SEO strategy will help your business improve its online visibility, attract quality traffic, and generate more leads. 
 
 As Our team is committed to delivering a transparent and measurable SEO strategy that delivers results, We look forward to working with you to achieve your SEO goals and help your business succeed in greatly.
