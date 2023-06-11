@@ -1,1 +1,1 @@
-Welcome to the Digital-Marketing wiki!
+Welcome to the Digital-Marketing Wiki!
