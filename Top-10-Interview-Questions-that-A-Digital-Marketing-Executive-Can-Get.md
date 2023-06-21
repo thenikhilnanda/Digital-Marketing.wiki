@@ -17,4 +17,7 @@
 
 **9. Have you ever managed a team of digital marketers before? How do you approach leading and motivating your team members?** Yes, I have managed a team of digital marketers before. I approach leadership by setting clear goals and expectations, providing regular feedback, and creating a supportive and collaborative work environment.
 
-**10. How do you prioritize and manage your workload when working on multiple campaigns simultaneously? What strategies do you use to ensure that you are meeting your deadlines and achieving your goals?** I prioritize and manage my workload by using project management tools, such as Trello, Notion, and setting realistic deadlines. I also communicate regularly with team members to ensure that everyone is on the same page and that we are meeting our goals.
+**10. How do you prioritize and manage your workload when working on multiple campaigns simultaneously? What strategies do you use to ensure that you are meeting your deadlines and achieving your goals?** I prioritize and manage my workload by using project management tools, such as Trello, and Notion, and setting realistic deadlines. I also communicate regularly with team members to ensure that everyone is on the same page and that we are meeting our goals.
+
+**11. What do you think are the biggest challenges facing digital marketers today?**
+Talk about present-day problems like ad being flooded, increased competition, privacy laws, algorithm upgrades, and the ongoing need to adopt new technology. Give examples of your past success overcoming comparable challenges.
