@@ -84,21 +84,21 @@ Hair loss in both men and women can be treated surgically with a FUT hair transp
 ### 1. The aforementioned criteria account for the ideal candidature:
 We’ll be checking out the basic candidacy by discussing factors like age, diagnosis, hair thickness, area of balding, and hair colour.
 
-**Age:**
+**a. Age:**
 * People over the age of 25 usually undergo FUT hair transplantation. 
 * This is because young people's hair loss patterns are less predictable.
 
-**Diagnosis:** 
+**b. Diagnosis:** 
 * Men with the Norwood pattern of hair loss typically respond well to hair transplantation, according to the diagnosis. 
 * A hairline that is receding and thinning hair on top of the head are traits associated with this pattern.
 
-**Hair thickness:** 
+**c. Hair thickness:** 
 * People with a high hair follicle density typically benefit more from FUT hair transplantation since there are more hair follicles available for transplant.
 
-**Area of balding:** 
+**d. Area of balding:** 
 * FUT hair transplants are most effective for repairing hair loss in the front of the head, where the hair is often the most noticeable in nature.
 
-**Hair colour:**
+**e. Hair colour:**
 * People with hair colours that are close to their skin tones typically make better candidates for FUT hair transplants since they experience fewer problems with colour contrast. 
 * The transplanted hair will blend in better with the patient's scalp as a result.
 
