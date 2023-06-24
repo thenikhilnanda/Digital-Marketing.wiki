@@ -1,3 +1,10 @@
+**📌 Write a minimum 1,500-word article on FUT Hair Transplant strictly using the following headings,**
+- Introduction to FUT Hair Transplant (Max 4-5 lines)
+- Advantages and Disadvantages of FUT Hair Transplant (min 300 words)
+- Step-by-step description of the FUT procedure (min 400 words)
+- Candidacy and Cost of FUT Hair Transplant (in India) (min 300 words)
+
+***
 # FUT Hair Transplant: Your Ultimate Handbook for Effective Hair Restoration
 
 ## Introduction to FUT Hair Transplant
