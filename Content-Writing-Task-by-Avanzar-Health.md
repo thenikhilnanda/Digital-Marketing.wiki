@@ -124,9 +124,7 @@ When comparing costs from various clinics for a FUT hair transplant, it is key t
 
 ### Let’s decode the cost of FUT hair transplant treatment in various cities of India through the table below.
 
-
-
-
+City | The cost of FUT treatment
 -- | --
 Delhi | The cost of FUT treatment in Delhi can range from ₹60,000 to ₹1,00,000
 Bangalore | The cost of FUT treatment in Banglore can range from ₹70,000 to ₹1,20,000
