@@ -8,8 +8,7 @@
 **SOURCE:**
 IoTx[ https://motwane.com/product_category/iotx/](https://motwane.com/product_category/iotx/)
 
-## Enhance Transformer Performance with IoTx: The Ultimate Smart Transformer Monitoring Device
-
+### Enhance Transformer Performance with IoTx: The Ultimate Smart Transformer Monitoring Device 
 If you are prepared to modernize your monitoring of transformers, Look no further than the innovative IoTx technology from Motwane. IoTx is a cutting-edge method created to turn any regular transformer into a "Smart Transformer." Your transformer fleet may be effortlessly connected to the cloud with our plug-and-play device, opening up a world of possibilities for predictive and preventative maintenance.
 
 ### Why IoTx?
