@@ -22,7 +22,7 @@
 **10. How do you communicate and collaborate with other team members, such as web developers, designers, or social media managers, to ensure that your SEO and content writing efforts align with overall business goals?** I communicate and collaborate with other team members by setting clear expectations, providing regular updates, and ensuring that everyone understands their roles and responsibilities.
 
 
-### Additional Question Perks
+### 📌 Additional Question Perks
 * What are the structural changes you’ll book for a new website?
 * What will be your SEO Strategy for the new website?
 * What technical SEO will you apply for New Website?
