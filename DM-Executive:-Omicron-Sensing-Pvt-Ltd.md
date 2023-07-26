@@ -6,6 +6,7 @@ Over the years, I have gained extensive experience in digital marketing, primari
 
 **❓ How do you stay up-to-date with the latest trends and best practices in digital marketing?**
 As a passionate Internet enthusiast, I believe continuous learning is essential in the dynamic world of digital marketing. I regularly follow industry-leading blogs, attend webinars, and participate in relevant online communities to stay abreast of the latest trends and best practices. Additionally, I actively engage in networking on LinkedIn to connect with fellow professionals and share insights.
+* Blackhatworld: https://blackhatworld.com/
 
 **❓ As a digital marketer, how do you approach backlink building, and what tools do you use for this purpose?**
 Backlink building is a crucial aspect of SEO, and I approach it with a focus on quality and relevance. I identify authoritative and reputable websites in the same niche and seek opportunities for guest posting, collaborations, and outreach. To streamline the process, I use premium tools like Ahrefs and RankerX to analyze competitors' backlinks and find potential linking opportunities.
@@ -27,6 +28,9 @@ Prompt engineering is all about delivering quick and effective solutions. As a d
 
 **❓ How do you leverage your graphic design skills to create visually appealing and engaging content for digital marketing campaigns?**
 Graphic design plays a significant role in creating visually appealing content that captures the audience's attention. I utilize my graphic design skills to craft eye-catching social media graphics, infographics, and visual elements for blog posts and website pages. By incorporating compelling visuals that align with the brand's identity, I aim to enhance engagement and improve overall content performance.
+* Banner Design: https://in.pinterest.com/thenikhilnanda/posters/
 
 **❓ Could you share some of your travel photography work and how you believe it enhances storytelling in marketing?**
 Travel photography is one of my passions, and I often use it to enhance storytelling in marketing campaigns. By capturing compelling images of destinations, experiences, and products, I can create a visual narrative that resonates with the target audience. Travel photography adds an element of authenticity and emotion, allowing brands to connect with their audience on a deeper level. Whether it's showcasing the beauty of a location or evoking wanderlust, travel photography can significantly impact the effectiveness of marketing campaigns.
+* Google Map: https://maps.app.goo.gl/7L1D3V39CqZA38HP7
+* Photography: https://www.instagram.com/pixelbundle/
